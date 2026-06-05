@@ -1,4 +1,4 @@
-# VetSet
+# Veteris Setup
 Setup Instructions for the Veteris Revived Custom Server
 
 Veteris Revived is now live at repo.emoticonyt.site!
